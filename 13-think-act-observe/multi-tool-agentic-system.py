@@ -293,7 +293,7 @@ if __name__ == "__main__":
     setup_db()
     seed_data()
 
-    with open(r"C:\Users\mindf\OneDrive\Projects\mindful-learning-academy\ey-24-01\key-vault\groq\api.key") as f:
+    with open(r"C:\Users\mindf\OneDrive\Projects\mindful-learning-academy\infosys-ai\agentic-ai-221226\key-vault\groq\api.key") as f:
         api_key = f.read().strip()
 
     llm = get_llm(api_key)
